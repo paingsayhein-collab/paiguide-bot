@@ -1,0 +1,5 @@
+.cache/
+.cache/
+
+.local/share/pnpm/
+terminal_full_output/
